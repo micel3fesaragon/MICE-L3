@@ -1,8 +1,8 @@
 {
   "meta": {
-    "semestre": "2026-II",
+    "semestre": "2025-II",
     "actualizado": "2026-11-30",
-    "total": 55,
+    "total": 52,
     "nota": "Se genera con scripts/actualizar_semestre.py: solo los profesores del semestre. El correo se puede editar a mano y se conserva al actualizar; sin correo no se muestra."
   },
   "profesores": [
@@ -107,10 +107,6 @@
       "correo": "gerardocastilloj5@aragon.unam.mx"
     },
     {
-      "nombre": "MARTINEZ ROMERO KARINA",
-      "correo": "karinamartineziu0@aragon.unam.mx"
-    },
-    {
       "nombre": "MORENO ESPINOZA OSCAR GUADALUPE",
       "correo": "oscarespinozaf3@aragon.unam.mx"
     },
@@ -135,20 +131,12 @@
       "correo": "fernandonava16@aragon.unam.mx"
     },
     {
-      "nombre": "OTERO TORRES KARLA ITZEL",
-      "correo": "karlaoterop8@aragon.unam.mx"
-    },
-    {
       "nombre": "PAREDES ROMERO ADRIAN",
       "correo": "adrianparedespar@aragon.unam.mx"
     },
     {
       "nombre": "PATIÑO RODRIGUEZ RAMON",
       "correo": "ramonrodriguezn9@aragon.unam.mx"
-    },
-    {
-      "nombre": "PEREZ GARCIA CHRISTIAN JAIR",
-      "correo": "christianperezr4@aragon.unam.mx"
     },
     {
       "nombre": "PEREZ LUIS CARLOS JAVIER",
@@ -165,6 +153,10 @@
     {
       "nombre": "REYES ESCALERA OSCAR",
       "correo": "oscarreyes55a@aragon.unam.mx"
+    },
+    {
+      "nombre": "REYES RAMIREZ EDGAR ANTONIO",
+      "correo": null
     },
     {
       "nombre": "RODRIGUEZ ARGUMEDO URIEL",
@@ -185,14 +177,6 @@
     {
       "nombre": "SOTO DURAN CHARLIE MICHEL EDUARDO",
       "correo": "charlieduranwa@aragon.unam.mx"
-    },
-    {
-      "nombre": "SUAREZ PINEDA MANUEL",
-      "correo": "manuelsuarez32@aragon.unam.mx"
-    },
-    {
-      "nombre": "VAZQUEZ MARTINEZ FERNANDO XAVIER",
-      "correo": "fernandovazquezia@aragon.unam.mx"
     },
     {
       "nombre": "VEGA SALOME RAUL",
@@ -217,6 +201,10 @@
     {
       "nombre": "VILLEGAS JIMENEZ ERNESTO ALONSO",
       "correo": "ernestovillegas723@aragon.unam.mx"
+    },
+    {
+      "nombre": "ZARAGOZA BUCHAIN RODOLFO",
+      "correo": null
     },
     {
       "nombre": "ZEPEDA CERVANTES ERIKA ANDREA",
