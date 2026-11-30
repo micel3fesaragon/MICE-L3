@@ -1,7 +1,7 @@
 {
   "meta": {
-    "semestre": "2027-I",
-    "actualizado": "2026-11-12",
+    "semestre": "2026-II",
+    "actualizado": "2026-11-30",
     "total": 55,
     "nota": "Se genera con scripts/actualizar_semestre.py: solo los profesores del semestre. El correo se puede editar a mano y se conserva al actualizar; sin correo no se muestra."
   },
@@ -135,6 +135,10 @@
       "correo": "fernandonava16@aragon.unam.mx"
     },
     {
+      "nombre": "OTERO TORRES KARLA ITZEL",
+      "correo": "karlaoterop8@aragon.unam.mx"
+    },
+    {
       "nombre": "PAREDES ROMERO ADRIAN",
       "correo": "adrianparedespar@aragon.unam.mx"
     },
@@ -153,10 +157,6 @@
     {
       "nombre": "PISCIL RUBIO ULISES TADEO",
       "correo": "ulisespiscil86@aragon.unam.mx"
-    },
-    {
-      "nombre": "RAMIREZ FLORES ANTONIO",
-      "correo": "antonioramirezb9@aragon.unam.mx"
     },
     {
       "nombre": "RAMIREZ RAMIREZ SERGIO",
