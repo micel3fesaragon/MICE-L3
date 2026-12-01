@@ -1,8 +1,8 @@
 {
   "meta": {
-    "semestre": "2025-II",
-    "actualizado": "2026-11-30",
-    "total": 52,
+    "semestre": "2026-I",
+    "actualizado": "2026-12-01",
+    "total": 54,
     "nota": "Se genera con scripts/actualizar_semestre.py: solo los profesores del semestre. El correo se puede editar a mano y se conserva al actualizar; sin correo no se muestra."
   },
   "profesores": [
@@ -87,6 +87,10 @@
       "correo": "enriqueherreraheh@aragon.unam.mx"
     },
     {
+      "nombre": "JUAREZ MERCADO LLOSERLINDA YAQUELIN",
+      "correo": null
+    },
+    {
       "nombre": "LECHUGA ALARCON LUIS ALBERTO",
       "correo": "albertoalarconf2@aragon.unam.mx"
     },
@@ -105,6 +109,10 @@
     {
       "nombre": "MARTINEZ CASTILLO GERARDO",
       "correo": "gerardocastilloj5@aragon.unam.mx"
+    },
+    {
+      "nombre": "MARTINEZ ROMERO KARINA",
+      "correo": "karinamartineziu0@aragon.unam.mx"
     },
     {
       "nombre": "MORENO ESPINOZA OSCAR GUADALUPE",
@@ -131,6 +139,10 @@
       "correo": "fernandonava16@aragon.unam.mx"
     },
     {
+      "nombre": "OTERO TORRES KARLA ITZEL",
+      "correo": "karlaoterop8@aragon.unam.mx"
+    },
+    {
       "nombre": "PAREDES ROMERO ADRIAN",
       "correo": "adrianparedespar@aragon.unam.mx"
     },
@@ -155,10 +167,6 @@
       "correo": "oscarreyes55a@aragon.unam.mx"
     },
     {
-      "nombre": "REYES RAMIREZ EDGAR ANTONIO",
-      "correo": null
-    },
-    {
       "nombre": "RODRIGUEZ ARGUMEDO URIEL",
       "correo": "l3.urielrodriguez@aragon.unam.mx"
     },
@@ -179,8 +187,12 @@
       "correo": "charlieduranwa@aragon.unam.mx"
     },
     {
-      "nombre": "VEGA SALOME RAUL",
-      "correo": "raulvegac2@aragon.unam.mx"
+      "nombre": "SUAREZ PINEDA MANUEL",
+      "correo": "manuelsuarez32@aragon.unam.mx"
+    },
+    {
+      "nombre": "VAZQUEZ MARTINEZ FERNANDO XAVIER",
+      "correo": "fernandovazquezia@aragon.unam.mx"
     },
     {
       "nombre": "VERDE CRUZ ABEL",
@@ -201,10 +213,6 @@
     {
       "nombre": "VILLEGAS JIMENEZ ERNESTO ALONSO",
       "correo": "ernestovillegas723@aragon.unam.mx"
-    },
-    {
-      "nombre": "ZARAGOZA BUCHAIN RODOLFO",
-      "correo": null
     },
     {
       "nombre": "ZEPEDA CERVANTES ERIKA ANDREA",

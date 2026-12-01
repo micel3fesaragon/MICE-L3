@@ -4,14 +4,6 @@
   },
   "profesores": [
     {
-      "nombre": "MARTINEZ ROMERO KARINA",
-      "correo": "karinamartineziu0@aragon.unam.mx"
-    },
-    {
-      "nombre": "OTERO TORRES KARLA ITZEL",
-      "correo": "karlaoterop8@aragon.unam.mx"
-    },
-    {
       "nombre": "PEREZ GARCIA CHRISTIAN JAIR",
       "correo": "christianperezr4@aragon.unam.mx"
     },
@@ -20,12 +12,8 @@
       "correo": "antonioramirezb9@aragon.unam.mx"
     },
     {
-      "nombre": "SUAREZ PINEDA MANUEL",
-      "correo": "manuelsuarez32@aragon.unam.mx"
-    },
-    {
-      "nombre": "VAZQUEZ MARTINEZ FERNANDO XAVIER",
-      "correo": "fernandovazquezia@aragon.unam.mx"
+      "nombre": "VEGA SALOME RAUL",
+      "correo": "raulvegac2@aragon.unam.mx"
     }
   ]
 }
