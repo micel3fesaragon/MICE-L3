@@ -1,8 +1,8 @@
 {
   "meta": {
-    "semestre": "2026-I",
+    "semestre": "2027-I",
     "actualizado": "2026-12-01",
-    "total": 54,
+    "total": 55,
     "nota": "Se genera con scripts/actualizar_semestre.py: solo los profesores del semestre. El correo se puede editar a mano y se conserva al actualizar; sin correo no se muestra."
   },
   "profesores": [
@@ -87,10 +87,6 @@
       "correo": "enriqueherreraheh@aragon.unam.mx"
     },
     {
-      "nombre": "JUAREZ MERCADO LLOSERLINDA YAQUELIN",
-      "correo": null
-    },
-    {
       "nombre": "LECHUGA ALARCON LUIS ALBERTO",
       "correo": "albertoalarconf2@aragon.unam.mx"
     },
@@ -139,10 +135,6 @@
       "correo": "fernandonava16@aragon.unam.mx"
     },
     {
-      "nombre": "OTERO TORRES KARLA ITZEL",
-      "correo": "karlaoterop8@aragon.unam.mx"
-    },
-    {
       "nombre": "PAREDES ROMERO ADRIAN",
       "correo": "adrianparedespar@aragon.unam.mx"
     },
@@ -151,12 +143,20 @@
       "correo": "ramonrodriguezn9@aragon.unam.mx"
     },
     {
+      "nombre": "PEREZ GARCIA CHRISTIAN JAIR",
+      "correo": "christianperezr4@aragon.unam.mx"
+    },
+    {
       "nombre": "PEREZ LUIS CARLOS JAVIER",
       "correo": "carlosperez82@aragon.unam.mx"
     },
     {
       "nombre": "PISCIL RUBIO ULISES TADEO",
       "correo": "ulisespiscil86@aragon.unam.mx"
+    },
+    {
+      "nombre": "RAMIREZ FLORES ANTONIO",
+      "correo": "antonioramirezb9@aragon.unam.mx"
     },
     {
       "nombre": "RAMIREZ RAMIREZ SERGIO",
@@ -193,6 +193,10 @@
     {
       "nombre": "VAZQUEZ MARTINEZ FERNANDO XAVIER",
       "correo": "fernandovazquezia@aragon.unam.mx"
+    },
+    {
+      "nombre": "VEGA SALOME RAUL",
+      "correo": "raulvegac2@aragon.unam.mx"
     },
     {
       "nombre": "VERDE CRUZ ABEL",

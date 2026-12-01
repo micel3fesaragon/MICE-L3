@@ -4,16 +4,8 @@
   },
   "profesores": [
     {
-      "nombre": "PEREZ GARCIA CHRISTIAN JAIR",
-      "correo": "christianperezr4@aragon.unam.mx"
-    },
-    {
-      "nombre": "RAMIREZ FLORES ANTONIO",
-      "correo": "antonioramirezb9@aragon.unam.mx"
-    },
-    {
-      "nombre": "VEGA SALOME RAUL",
-      "correo": "raulvegac2@aragon.unam.mx"
+      "nombre": "OTERO TORRES KARLA ITZEL",
+      "correo": "karlaoterop8@aragon.unam.mx"
     }
   ]
 }
